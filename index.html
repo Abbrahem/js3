@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مخطط أيام الأسبوع</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <div class="planner-container">
+        <h1>📅 مخطط أيام الأسبوع</h1>
+        <p class="subtitle">أدخل يوم من أيام الأسبوع للحصول على رسالتك الشخصية!</p>
+        
+        <div class="input-section">
+            <label for="dayInput">أي يوم اليوم؟</label>
+            <input type="text" id="dayInput" placeholder="مثال: الاثنين، الثلاثاء، الجمعة..." autocomplete="off">
+            <button type="button" id="getPlanBtn">احصل على خطة اليوم</button>
+        </div>
+        
+        <div id="messageDisplay" class="message-display"></div>
+        
+        <div class="quick-buttons">
+            <h3>اختيار سريع:</h3>
+            <div class="day-buttons">
+                <button class="day-btn" data-day="الاثنين">الاثنين</button>
+                <button class="day-btn" data-day="الثلاثاء">الثلاثاء</button>
+                <button class="day-btn" data-day="الأربعاء">الأربعاء</button>
+                <button class="day-btn" data-day="الخميس">الخميس</button>
+                <button class="day-btn" data-day="الجمعة">الجمعة</button>
+                <button class="day-btn" data-day="السبت">السبت</button>
+                <button class="day-btn" data-day="الأحد">الأحد</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="index.js"></script>
+</body>
+</html>
